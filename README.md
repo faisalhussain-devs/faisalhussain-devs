@@ -1,8 +1,4 @@
-# Faisal Hussain
-
-I build Python backends and applied AI systems. I'm a B.Tech student at IIIT Bhopal (class of 2027), open to internships and early-career roles in backend engineering and applied AI.
-
-[Resume](https://drive.google.com/file/d/1kpFDnXdEAKtrX0i8UqVG8w2dEXf3t7MA/view) · [LinkedIn](https://www.linkedin.com/in/faisal-hussain-199221282/) · [X](https://x.com/FaisalHuss7900)
+Open to internships and early-career roles · [Resume](https://drive.google.com/file/d/1kpFDnXdEAKtrX0i8UqVG8w2dEXf3t7MA/view)
 
 ## Projects
 
